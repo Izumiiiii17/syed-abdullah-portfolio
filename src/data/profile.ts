@@ -41,7 +41,7 @@ export const PROFILE = {
   githubUsername: 'Izumiiiii17',
   githubUrl: 'https://github.com/Izumiiiii17',
   linkedinUrl: 'https://www.linkedin.com/in/syed-abdullah-hussaini-/',
-  resumePath: '/Syed_Abdullah_Hussaini_Resume.pdf',
+  resumePath: `${import.meta.env.BASE_URL}Syed_Abdullah_Hussaini_Resume.pdf`,
   resumeFilename: 'Syed_Abdullah_Hussaini_Resume.pdf',
   heroFloatingLabels: ['JAVA', 'SPRING BOOT', 'ANGULAR', 'REACT', 'AWS'],
   stats: [

@@ -6,7 +6,7 @@ import { ProjectDetails } from './pages/ProjectDetails/ProjectDetails';
 
 export function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename={import.meta.env.BASE_URL.replace(/\/$/, '')}>
       <div className="min-h-screen bg-void text-ink">
         <Navbar />
         <Routes>
